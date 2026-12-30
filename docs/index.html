@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shopify Stocky PO to Inventory CSV Converter &amp; Case-Pack Unpacker</title>
+  <meta name="description" content="Open-source CLI, Go package, and browser utility for converting discontinued Shopify Stocky purchase orders and distributor case-pack invoices into Shopify Inventory CSVs." />
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      color: #0f172a;
+      background: #f8fafc;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 48px 20px 72px; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 24px -16px rgba(15, 23, 42, 0.12);
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #059669;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 30px; line-height: 1.22; margin: 0 0 12px; letter-spacing: -0.02em; }
+    h2 { font-size: 20px; margin: 0 0 12px; }
+    p { color: #334155; margin: 0 0 14px; }
+    a { color: #059669; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none !important;
+    }
+    .btn-primary { background: #090b10; color: #ffffff; }
+    .btn-secondary { background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; }
+    pre {
+      background: #090b10;
+      color: #e2e8f0;
+      padding: 16px;
+      border-radius: 12px;
+      overflow-x: auto;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    ul { padding-left: 20px; color: #334155; }
+    li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <span class="eyebrow">Post-Stocky Sunset Migration Kit</span>
+      <h1>Shopify Stocky PO &amp; Supplier Sheet to Inventory CSV Converter</h1>
+      <p>
+        Open-source Node.js CLI and Go guardrail library maintained by the engineering team at <a href="https://steadysku.com/">SteadySKU</a>. Built for multi-vendor retail and Shopify POS merchants migrating off Shopify Stocky who need distributor case-pack unpacking, baseline <code>Cost per item</code> protection, and <code>.99</code> margin repricing.
+      </p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://steadysku.com/tools/stocky-po-to-shopify-csv/">Open Free Browser PO Converter &rarr;</a>
+        <a class="btn btn-secondary" href="https://steadysku.com/compare/stocky-alternative/">2026 Shopify Stocky Alternative Guide</a>
+        <a class="btn btn-secondary" href="https://apps.shopify.com/steadysku">SteadySKU on Shopify App Store</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Core Migration Guardrails Included</h2>
+      <ul>
+        <li><strong>Carton-to-Each Unpacking</strong>: Converts distributor case quantities and carton costs into sellable single-unit counts and unit COGS.</li>
+        <li><strong>Promo Cost Baseline Lock</strong>: Blocks temporary trade-show or seasonal supplier discounts from overwriting your baseline Shopify <code>InventoryItem.unitCost</code>.</li>
+        <li><strong><code>.99</code> Margin Guard &amp; POS Retag Batching</strong>: Flags margin-compressed SKUs, rounds suggested retail to <code>.99</code>, and emits <code>retag-YYYY-MM-DD</code> tags for brick-and-mortar barcode reprinting.</li>
+        <li><strong>Leading-Zero &amp; UPC Preservation</strong>: Pairs with our <a href="https://steadysku.com/tools/csv-checker/">Supplier CSV Trap Checker</a> and <a href="https://steadysku.com/guides/fix-shopify-csv-leading-zeros-scientific-notation/">Excel E+11 Barcode Fix Guide</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>CLI &amp; Go Package Quick Start</h2>
+      <pre>git clone https://github.com/moshu023/stocky-po-to-shopify-csv.git
+cd stocky-po-to-shopify-csv
+node ./bin/stocky-po-to-shopify.mjs ./fixtures/sample-stocky-po.csv --protect-promo --min-margin=0.52</pre>
+      <p style="margin-top:14px;margin-bottom:0;">
+        Go docs: <a href="https://pkg.go.dev/github.com/moshu023/stocky-po-to-shopify-csv">pkg.go.dev/github.com/moshu023/stocky-po-to-shopify-csv</a> &middot; Automated PDF &amp; 3PL Inbox: <a href="https://steadysku.com/guides/sync-supplier-pdf-price-lists-email-inventory-shopify/">Supplier PDF Sync Guide</a> &middot; <a href="https://steadysku.com/tools/3pl-committed-stock-calculator/">3PL Committed Stock Simulator</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>

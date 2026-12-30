@@ -1,0 +1,4 @@
+SKU,Barcode,Location,Ordered,Case_Pack,Case_Cost,Baseline_Cost,Retail_Price
+004821,089012345678,Austin Flagship,4,12,168.00,13.00,28.99
+009104,089012399102,Austin Flagship,6,6,54.00,11.50,24.99
+014520,089012388411,Austin Flagship,10,1,18.40,15.20,29.99

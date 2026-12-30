@@ -1,0 +1,28 @@
+{
+  "name": "stocky-po-to-shopify-csv",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & library to convert discontinued Shopify Stocky purchase orders and vendor case-pack sheets into Shopify Inventory CSVs with promo cost baseline protection and .99 margin repricing.",
+  "type": "module",
+  "bin": {
+    "stocky-po-to-shopify": "./bin/stocky-po-to-shopify.mjs"
+  },
+  "scripts": {
+    "test": "node --test ./test/converter.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/moshu023/stocky-po-to-shopify-csv.git"
+  },
+  "homepage": "https://steadysku.com/tools/stocky-po-to-shopify-csv/",
+  "keywords": [
+    "shopify",
+    "stocky",
+    "shopify-pos",
+    "purchase-order",
+    "inventory-csv",
+    "unit-cost",
+    "ecommerce"
+  ],
+  "author": "Moshu Labs",
+  "license": "MIT"
+}
